@@ -8,4 +8,3 @@
 - [🛎 Rules](https://github.com/gyu716625/Otjang-backend/wiki/Rules)
 - [[✏️ Meeting Log]]
 - [[💬 Retrospective]]
-- [[🔗 Reference]]
