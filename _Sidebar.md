@@ -1,11 +1,11 @@
-- [🏠 Home](https://github.com/codestates/otjang-client/wiki/%F0%9F%8F%A0--Home)
-- [✔️ Expected Features](https://github.com/codestates/otjang-client/wiki#%EF%B8%8F-expected-features)
-- [🛠 Tech Stack](https://github.com/codestates/otjang-client/wiki#-tech-stack)
-- [⚙️ Tech Architecture](https://github.com/codestates/otjang-client/wiki#%EF%B8%8F-tech-architecture)
-- [📱 Wire Frame](https://github.com/codestates/otjang-client/wiki#-wire-frame)
-- [🗄 Schema](https://github.com/codestates/otjang-client/wiki#-schema)
-- [📝 API Docs](https://github.com/codestates/otjang-client/wiki/%F0%9F%93%9D-API-Docs)
-- [🛎 Rules](https://github.com/codestates/otjang-client/wiki/Rules)
+- [🏠 Home](https://github.com/gyu716625/Otjang-backend/wiki/%F0%9F%8F%A0--Home)
+- [✔️ Expected Features](https://github.com/gyu716625/Otjang-backend/wiki#%EF%B8%8F-expected-features)
+- [🛠 Tech Stack](https://github.com/gyu716625/Otjang-backend/wiki#-tech-stack)
+- [⚙️ Tech Architecture](https://github.com/gyu716625/Otjang-backend/wiki#%EF%B8%8F-tech-architecture)
+- [📱 Wire Frame](https://github.com/gyu716625/Otjang-backend/wiki#-wire-frame)
+- [🗄 Schema](https://github.com/gyu716625/Otjang-backend/wiki#-schema)
+- [📝 API Docs](https://github.com/gyu716625/Otjang-backend/wiki/%F0%9F%93%9D-API-Docs)
+- [🛎 Rules](https://github.com/gyu716625/Otjang-backend/wiki/Rules)
 - [[✏️ Meeting Log]]
 - [[💬 Retrospective]]
 - [[🔗 Reference]]
